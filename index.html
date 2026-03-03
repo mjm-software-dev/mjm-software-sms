@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MJM Software – SMS</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 40px auto; max-width: 820px; padding: 0 16px; line-height: 1.5; }
+    h1,h2 { line-height: 1.2; }
+    .muted { color: #555; }
+    code { background: #f3f3f3; padding: 2px 6px; border-radius: 6px; }
+    a { color: inherit; }
+    hr { margin: 28px 0; }
+  </style>
+</head>
+<body>
+  <h1>MJM Software – SMS Program</h1>
+  <p class="muted">This page provides our SMS program information, privacy policy, and terms.</p>
+
+  <h2>SMS Program Summary</h2>
+  <ul>
+    <li><strong>Program:</strong> Informational alerts and notifications requested by users.</li>
+    <li><strong>Opt-in:</strong> Users opt in by providing their mobile number and explicitly requesting SMS alerts.</li>
+    <li><strong>Opt-out:</strong> Reply <code>STOP</code> to unsubscribe at any time.</li>
+    <li><strong>Help:</strong> Reply <code>HELP</code> for assistance.</li>
+    <li><strong>Message frequency:</strong> Varies based on user settings and event triggers.</li>
+    <li><strong>Fees:</strong> Message and data rates may apply.</li>
+    <li><strong>Contact:</strong> <a href="mailto:YOUR_EMAIL_HERE">YOUR_EMAIL_HERE</a></li>
+  </ul>
+
+  <hr />
+
+  <h2 id="privacy">Privacy Policy</h2>
+  <p><strong>What we collect:</strong> Your mobile phone number and basic message metadata (such as delivery status and timestamps) to provide SMS notifications you request.</p>
+  <p><strong>How we use it:</strong> We use this information solely to send informational alerts/notifications and to support and improve message delivery.</p>
+  <p><strong>Sharing:</strong> We do not sell your personal information. We may share information with service providers necessary to deliver messages (e.g., messaging carriers and our SMS platform provider) only for the purpose of providing the service.</p>
+  <p><strong>Retention:</strong> We retain data only as long as needed for service operation, compliance, and dispute resolution.</p>
+  <p><strong>Your choices:</strong> You can opt out at any time by replying <code>STOP</code>. For help, reply <code>HELP</code>.</p>
+  <p><strong>Contact:</strong> If you have questions, email <a href="mailto:YOUR_EMAIL_HERE">YOUR_EMAIL_HERE</a>.</p>
+
+  <hr />
+
+  <h2 id="terms">Terms &amp; Conditions</h2>
+  <p>By opting in to receive SMS messages from <strong>MJM Software</strong>, you agree to these terms:</p>
+  <ul>
+    <li><strong>Program description:</strong> Informational alerts/notifications based on user-requested settings.</li>
+    <li><strong>Message frequency:</strong> Varies.</li>
+    <li><strong>Cost:</strong> Message and data rates may apply.</li>
+    <li><strong>Opt-out:</strong> Reply <code>STOP</code> to cancel. After opting out, you may receive a final confirmation message.</li>
+    <li><strong>Help:</strong> Reply <code>HELP</code> for help.</li>
+    <li><strong>Supported carriers:</strong> Major U.S. carriers supported; delivery is subject to carrier availability.</li>
+    <li><strong>No liability for delays:</strong> Message delivery is not guaranteed and may be delayed or blocked by carriers.</li>
+  </ul>
+
+  <p class="muted">Last updated: <span id="date"></span></p>
+  <script>
+    document.getElementById("date").textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
